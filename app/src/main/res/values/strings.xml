@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasks</string>
+
+    <string name="tasks_title">Задачи</string>
+    <string name="task_title">Задача</string>
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактирование задачи</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Изменить</string>
+    <string name="back">Назад</string>
+
+    <string name="title_hint">Название</string>
+    <string name="description_hint">Описание</string>
+    <string name="time_label">Время: %1$s</string>
+    <string name="choose_time">Выбрать время</string>
+    <string name="choose_date">Выбрать дату</string>
+    <string name="date_label">Дата: %1$s</string>
+
+    <string name="sort">Сортировка</string>
+    <string name="sort_date_asc">По дате (возрастание)</string>
+    <string name="sort_date_desc">По дате (убывание)</string>
+    <string name="sort_alphabet">По алфавиту</string>
+
+    <string name="empty_tasks">На выбранную дату задач нет</string>
+    <string name="delete_confirm_title">Удалить задачу?</string>
+    <string name="delete_confirm_message">Это действие нельзя отменить.</string>
+    <string name="task_not_found">Задача не найдена</string>
+    <string name="error_title">Ошибка</string>
+    <string name="retry">Повторить</string>
+    <string name="title_required">Введите название задачи</string>
+    <string name="today">Сегодня</string>
+</resources>
